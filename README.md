@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [Where Kawasaki Z650RS looks best on Samui roads?](https://samui-bikes.com/en/motorcycle-rental-koh-samui/rent-kawasaki-z650rs/where-kawasaki-z650rs-looks-best-on-samui-roads/)
+
+On the north coast road from Chaweng at 6 a.m., the early light catching the chrome exhaust and tank with fishing boats on the horizon, the Z650RS at 70 km/h matched its setting exactly - parked against the Gulf at the Mae Nam viewpoint it is a photo riders take home. At the Fisherman's Village Thursday market, its 1970s styling and the 40-year-old shophouses and wooden piers align as no modern bike does; three groups stopped in ten minutes. On the Nathon straight at 90 km/h in fifth its twin note expands where the road allows the speed. Up the mountain pass at 55 km/h the chrome and teardrop tank on a tight corner show its retro-modern character, though the canopy dims photos. Its limit is sand - a Hua Thanon track I walked it across on road tyres. It looks and rides best at four spots: the north coast at dawn, the Fisherman's Village, the Nathon straight and the mountain pass above town.
+
+*November 28, 2026 · EN*
+
 ### [Which is better Honda CMX300 Rebel vs CB300R on Samui?](https://samui-bikes.com/en/motorcycle-rental-koh-samui/rent-honda-cmx300-rebel/which-is-better-honda-cmx300-rebel-vs-cb300r-samui/)
 
 I rode the Rebel 300 and CB300R back-to-back on the same Samui loop because step-up riders often weigh these two Hondas against each other - they share a 286cc heart but could not feel more different, the Rebel a low, relaxed cruiser, the CB300R an upright sporty naked. Putting both feet down at a Bophut junction the gap is obvious: the Rebel's 690 mm seat lets almost anyone flat-foot while the CB300R's 800 mm leaves shorter riders on tiptoe, far less intimidating for petite riders. Tipping into the Lad Koh bends the CB300R comes alive, light and keen to rev, where the Rebel prefers to amble the flat coast. Settling in for a long stint, the Rebel's armchair posture is more relaxing while the CB300R's upright stance suits active riding. Same engine size, opposite characters: pick the Rebel 300 for easy coastal days, the CB300R for keen riders who want to carve the hills.
