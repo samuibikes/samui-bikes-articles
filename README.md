@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [Why AJ Saber Tiger is a strong e scooter rental on Samui?](https://samui-bikes.com/en/e-scooter-rental-koh-samui/rent-aj-saber-tiger/why-aj-saber-tiger-is-a-strong-e-scooter-rental-samui/)
+
+I took the Saber Tiger past Bo Phut one breezy afternoon expecting another sluggish electric and came back impressed - keeping pace with traffic at 65 km/h, I never felt the exposed, holding-everyone-up vulnerability slow e-scooters create on Samui's busier roads. Riding at the dominant traffic speed is a safety argument first: south of Lamai I held station with cars instead of being squeezed toward the gravel edge where slow scooters get into trouble. Its long range calms decisions too - 130 km from Mae Nam to the south coast and back with no gauge-watching pressure, so I rode measured and took the cautious line through wet bends. The honest caveat is no ABS; braking hard on a damp Na Mueang patch I felt the front bite and respected it, which is why it rewards experienced riders who modulate by feel. It solves the two things that let electrics down here - fast enough to ride with traffic, range to reach the whole island.
+
+*November 29, 2026 · EN*
+
 ### [Where Kawasaki Z650RS looks best on Samui roads?](https://samui-bikes.com/en/motorcycle-rental-koh-samui/rent-kawasaki-z650rs/where-kawasaki-z650rs-looks-best-on-samui-roads/)
 
 On the north coast road from Chaweng at 6 a.m., the early light catching the chrome exhaust and tank with fishing boats on the horizon, the Z650RS at 70 km/h matched its setting exactly - parked against the Gulf at the Mae Nam viewpoint it is a photo riders take home. At the Fisherman's Village Thursday market, its 1970s styling and the 40-year-old shophouses and wooden piers align as no modern bike does; three groups stopped in ten minutes. On the Nathon straight at 90 km/h in fifth its twin note expands where the road allows the speed. Up the mountain pass at 55 km/h the chrome and teardrop tank on a tight corner show its retro-modern character, though the canopy dims photos. Its limit is sand - a Hua Thanon track I walked it across on road tyres. It looks and rides best at four spots: the north coast at dawn, the Fisherman's Village, the Nathon straight and the mountain pass above town.
