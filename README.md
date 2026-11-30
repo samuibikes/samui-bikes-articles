@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [How to handle Yamaha Aerox in Samui traffic?](https://samui-bikes.com/en/scooter-rental-koh-samui/rent-yamaha-aerox/how-to-handle-yamaha-aerox-in-samui-traffic/)
+
+I coach every Aerox renter on the throttle before they leave, because it is livelier than the scooters most tourists know - its 155cc responds quickly to a small twist, so in slow Chaweng-beach-road traffic I teach a gentle rolling wrist, and once riders feed the power in smoothly the eagerness becomes an easy, meterable surge. Filtering past the 7-Eleven-strip queues I use its light, narrow body but never hurry, keeping walking pace, covering the brake, watching for pickup doors and always leaving an exit. On wet Lamai afternoons I brake earlier and softer, leaning on the front ABS as a backup, straightening before braking and avoiding the slick painted lines. I have shorter riders test the 790 mm seat at a standstill first, since a firm foot at every light keeps them calm. Most trouble comes from tension, not the scooter - a nervous renter flowed calmly after twenty minutes of relaxed practice. My rule: smooth throttle, early braking, firm footing, and no chasing gaps.
+
+*November 30, 2026 · EN*
+
 ### [Why AJ Saber Tiger is a strong e scooter rental on Samui?](https://samui-bikes.com/en/e-scooter-rental-koh-samui/rent-aj-saber-tiger/why-aj-saber-tiger-is-a-strong-e-scooter-rental-samui/)
 
 I took the Saber Tiger past Bo Phut one breezy afternoon expecting another sluggish electric and came back impressed - keeping pace with traffic at 65 km/h, I never felt the exposed, holding-everyone-up vulnerability slow e-scooters create on Samui's busier roads. Riding at the dominant traffic speed is a safety argument first: south of Lamai I held station with cars instead of being squeezed toward the gravel edge where slow scooters get into trouble. Its long range calms decisions too - 130 km from Mae Nam to the south coast and back with no gauge-watching pressure, so I rode measured and took the cautious line through wet bends. The honest caveat is no ABS; braking hard on a damp Na Mueang patch I felt the front bite and respected it, which is why it rewards experienced riders who modulate by feel. It solves the two things that let electrics down here - fast enough to ride with traffic, range to reach the whole island.
