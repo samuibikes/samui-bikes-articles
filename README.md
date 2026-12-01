@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [When AJ Saber Tiger range is enough for Samui day?](https://samui-bikes.com/en/e-scooter-rental-koh-samui/rent-aj-saber-tiger/when-aj-saber-tiger-range-is-enough-for-samui-day/)
+
+I logged a complete ring-road day on the Saber Tiger - Chaweng to Nathon, down to Lipa Noi, across to Hua Thanon, home - 78 km on the odometer with comfortable reserve left, and since the ring road is only 51 km, even a generous loop sits well inside its 150 km dual-battery range. Stringing Chaweng, Lamai, Silver Beach and Crystal Bay on a lazy afternoon used maybe 35 km, so beach-hoppers could ride two such days before recharging. Climbing to the Lamai viewpoint and the Magic Garden the range fell faster - sustained gradient and a passenger drain quickly, trimming the figure below 150 - but a single big mountain day still stayed well within range. The one scenario needing planning is back-to-back 100 km days with no overnight socket, fixed by a 2-3 hour lunchtime top-up. Overnight charging resets 150 km every morning, so on almost any realistic single Samui day range is simply not a question.
+
+*December 1, 2026 · EN*
+
 ### [How to handle Yamaha Aerox in Samui traffic?](https://samui-bikes.com/en/scooter-rental-koh-samui/rent-yamaha-aerox/how-to-handle-yamaha-aerox-in-samui-traffic/)
 
 I coach every Aerox renter on the throttle before they leave, because it is livelier than the scooters most tourists know - its 155cc responds quickly to a small twist, so in slow Chaweng-beach-road traffic I teach a gentle rolling wrist, and once riders feed the power in smoothly the eagerness becomes an easy, meterable surge. Filtering past the 7-Eleven-strip queues I use its light, narrow body but never hurry, keeping walking pace, covering the brake, watching for pickup doors and always leaving an exit. On wet Lamai afternoons I brake earlier and softer, leaning on the front ABS as a backup, straightening before braking and avoiding the slick painted lines. I have shorter riders test the 790 mm seat at a standstill first, since a firm foot at every light keeps them calm. Most trouble comes from tension, not the scooter - a nervous renter flowed calmly after twenty minutes of relaxed practice. My rule: smooth throttle, early braking, firm footing, and no chasing gaps.
