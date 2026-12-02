@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [How NIU NQi GTS dual battery works for Samui trips?](https://samui-bikes.com/en/e-scooter-rental-koh-samui/rent-niu-nqi-gts/how-niu-nqi-gts-dual-battery-works-for-samui-trips/)
+
+I opened the NQi GTS seat on my first ride to see how its two 60V packs work together, and it is seamless - the controller draws on both so the bike behaves like one big battery, balancing them automatically for the combined 135-160 km. Two beat one on Samui: more capacity, the option to remove just one for indoor charging, and the voltage the motor needs for real performance, why it outruns the single-battery NIUs. I charge both in place through the onboard socket at my Bo Phut guesthouse, 6-7 hours for a full fill - park near a socket, plug in after dinner, wake to full. When parking sits far from a socket I lift one pack out to charge in a Mae Nam apartment while the bike stays below. The app tracks combined charge and health at a glance. The two packs deliver 135-160 km, charge overnight in place or one indoors, and report through the app, so Samui trips need only an overnight plug-in.
+
+*December 2, 2026 · EN*
+
 ### [When AJ Saber Tiger range is enough for Samui day?](https://samui-bikes.com/en/e-scooter-rental-koh-samui/rent-aj-saber-tiger/when-aj-saber-tiger-range-is-enough-for-samui-day/)
 
 I logged a complete ring-road day on the Saber Tiger - Chaweng to Nathon, down to Lipa Noi, across to Hua Thanon, home - 78 km on the odometer with comfortable reserve left, and since the ring road is only 51 km, even a generous loop sits well inside its 150 km dual-battery range. Stringing Chaweng, Lamai, Silver Beach and Crystal Bay on a lazy afternoon used maybe 35 km, so beach-hoppers could ride two such days before recharging. Climbing to the Lamai viewpoint and the Magic Garden the range fell faster - sustained gradient and a passenger drain quickly, trimming the figure below 150 - but a single big mountain day still stayed well within range. The one scenario needing planning is back-to-back 100 km days with no overnight socket, fixed by a 2-3 hour lunchtime top-up. Overnight charging resets 150 km every morning, so on almost any realistic single Samui day range is simply not a question.
