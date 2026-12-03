@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [Where to ride Kawasaki Ninja 500 on Samui roads?](https://samui-bikes.com/en/motorcycle-rental-koh-samui/rent-kawasaki-ninja-500/where-to-ride-kawasaki-ninja-500-on-samui-roads/)
+
+I point Ninja 500 renters first at the flowing sweepers south of Hua Thanon - at dawn the bike strung the open bends into a smooth, fast rhythm suiting its midrange torque, faster corners than the mountain roads that it carries speed through with planted confidence, the most satisfying road on the island. On the Lad Koh climb above Chaweng it shows its sharper side on the switchbacks, more deliberate than a light 300 but never cumbersome, the power making short work of the gradient to the bay viewpoint. On the wider ring road near Nathon it settles into an effortless sixth-gear cruise with instant overtaking power. Loaded onto the Donsak ferry it opens the fast Surat Thani highways its extra power was made for. My ideal day balances all three: the sweepers at dawn, the Lad Koh climb mid-morning, the ring road home. Ride it on the sweepers, the Lad Koh climb, the ring road and across the ferry - varied roads suiting its all-round sport-touring talent.
+
+*December 3, 2026 · EN*
+
 ### [How NIU NQi GTS dual battery works for Samui trips?](https://samui-bikes.com/en/e-scooter-rental-koh-samui/rent-niu-nqi-gts/how-niu-nqi-gts-dual-battery-works-for-samui-trips/)
 
 I opened the NQi GTS seat on my first ride to see how its two 60V packs work together, and it is seamless - the controller draws on both so the bike behaves like one big battery, balancing them automatically for the combined 135-160 km. Two beat one on Samui: more capacity, the option to remove just one for indoor charging, and the voltage the motor needs for real performance, why it outruns the single-battery NIUs. I charge both in place through the onboard socket at my Bo Phut guesthouse, 6-7 hours for a full fill - park near a socket, plug in after dinner, wake to full. When parking sits far from a socket I lift one pack out to charge in a Mae Nam apartment while the bike stays below. The app tracks combined charge and health at a glance. The two packs deliver 135-160 km, charge overnight in place or one indoors, and report through the app, so Samui trips need only an overnight plug-in.
