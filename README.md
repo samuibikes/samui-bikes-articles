@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [Who is Horwin EK3 e scooter right for on Samui?](https://samui-bikes.com/en/e-scooter-rental-koh-samui/rent-horwin-ek3/who-is-horwin-ek3-e-scooter-right-for-on-samui/)
+
+At the Chaweng shop a German couple asked for the e-scooter with the highest range and lowest impact, and the staff pointed them to the Horwin EK3; they studied its dual-battery spec for five minutes, then returned two days later having done 90 km on one twin-charge across five locations with no top-up. That is the EK3 rider. On the full 52 km ring road it left me with both gauges over 30 per cent, and two-up on the Chaweng-Mae Nam road cost only 12 per cent, so a couple's week of 40 km beach days needs no midday charge. On the Fisherman's Village joints its suspension damped more composedly than the Super Soco, matching the G5 Pro. It is not the fast pick - it peaks near 55 km/h against the CPx's 70 - and has no app. It fits the eco-minded repeat visitor who plans long circuits, prefers range to top speed and is happy without an app.
+
+*December 4, 2026 · EN*
+
 ### [Where to ride Kawasaki Ninja 500 on Samui roads?](https://samui-bikes.com/en/motorcycle-rental-koh-samui/rent-kawasaki-ninja-500/where-to-ride-kawasaki-ninja-500-on-samui-roads/)
 
 I point Ninja 500 renters first at the flowing sweepers south of Hua Thanon - at dawn the bike strung the open bends into a smooth, fast rhythm suiting its midrange torque, faster corners than the mountain roads that it carries speed through with planted confidence, the most satisfying road on the island. On the Lad Koh climb above Chaweng it shows its sharper side on the switchbacks, more deliberate than a light 300 but never cumbersome, the power making short work of the gradient to the bay viewpoint. On the wider ring road near Nathon it settles into an effortless sixth-gear cruise with instant overtaking power. Loaded onto the Donsak ferry it opens the fast Surat Thani highways its extra power was made for. My ideal day balances all three: the sweepers at dawn, the Lad Koh climb mid-morning, the ring road home. Ride it on the sweepers, the Lad Koh climb, the ring road and across the ferry - varied roads suiting its all-round sport-touring talent.
