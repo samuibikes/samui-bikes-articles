@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [Best compact scooter Koh Samui beginner comparison](https://samui-bikes.com/en/blog/advices/best-compact-scooter-koh-samui-beginner-comparison/)
+
+I spend most of my handovers reassuring nervous first-timers, so I put the Yamaha Fazzio, Honda Scoopy, Yamaha Filano and Honda Click 125 around the quiet roads behind Chaweng Lake to map which one suits which fear. The Scoopy's 740 mm seat is the lowest by a whisker, ahead of the Fazzio's 750, Click's 757 and Filano's 760 - decisive for the shortest, most anxious riders flat-footing at every junction. Pulling away from the Bophut market crowd, the Fazzio's Blue Core hybrid eases power in most smoothly, never jerking a beginner. The Filano offers the most upright comfort and a wide footboard, and its retro looks photograph well. The Click 125 and Fazzio sip fuel most frugally over a week. Match the scooter to your specific worry: the Scoopy for the lowest seat, the Fazzio for smoothest power, the Filano for comfort and style, the Click 125 for value. All four are forgiving first bikes.
+
+*December 5, 2026 · EN*
+
 ### [Who is Horwin EK3 e scooter right for on Samui?](https://samui-bikes.com/en/e-scooter-rental-koh-samui/rent-horwin-ek3/who-is-horwin-ek3-e-scooter-right-for-on-samui/)
 
 At the Chaweng shop a German couple asked for the e-scooter with the highest range and lowest impact, and the staff pointed them to the Horwin EK3; they studied its dual-battery spec for five minutes, then returned two days later having done 90 km on one twin-charge across five locations with no top-up. That is the EK3 rider. On the full 52 km ring road it left me with both gauges over 30 per cent, and two-up on the Chaweng-Mae Nam road cost only 12 per cent, so a couple's week of 40 km beach days needs no midday charge. On the Fisherman's Village joints its suspension damped more composedly than the Super Soco, matching the G5 Pro. It is not the fast pick - it peaks near 55 km/h against the CPx's 70 - and has no app. It fits the eco-minded repeat visitor who plans long circuits, prefers range to top speed and is happy without an app.
