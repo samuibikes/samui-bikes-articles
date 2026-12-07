@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [Who should rent Honda CB300R on Koh Samui?](https://samui-bikes.com/en/motorcycle-rental-koh-samui/rent-honda-cb300r/who-should-rent-honda-cb300r-on-koh-samui/)
+
+At the Chaweng motorbike shop a German rider with seven years on naked bikes checked the CB300R's chain tension, levers and riding position before signing - not a tourist wanting transport but a motorcyclist wanting Samui's mountain roads ridden properly, and up the Nathon pass he took every corner at the bike's natural pace. Its 31 horsepower single pulled cleanly through the 8 per cent viewpoint climb at 55 km/h in third where a Click 125 would crawl in low gear. At 147 kg with combined braking it forgives unfamiliar Thai roads while staying engaging, a strong first-Thailand rental for anyone who rides 250 to 400cc at home. On the ring road straight sixth gear ran a relaxed 95 km/h. It is wrong for scooter-only riders - it needs a motorcycle licence and geared-bike experience. It suits licensed riders planning mountain and ring road routes who want feedback, not just transport - my most satisfied renters.
+
+*December 7, 2026 · EN*
+
 ### [How to plan a day trip on AJ Saber Tiger on Samui?](https://samui-bikes.com/en/e-scooter-rental-koh-samui/rent-aj-saber-tiger/how-to-plan-a-day-trip-on-aj-saber-tiger-samui/)
 
 I roll the Saber Tiger out of Chaweng by 8 a.m. with both packs full, and that single habit shapes the day - early beats the midday heat and the Chaweng-Lamai jams, and a full charge settles the range question before I turn a wheel. I ride the ring road anticlockwise - Chaweng, Bo Phut, Mae Nam, Nathon - staying on the quiet north coast while fresh, the 80 km/h pace holding traffic speed on the open stretches and avoiding backtracking. I time a long lunch at Nathon and pull a pack indoors to charge by the pier while I eat, dovetailing rest, food and top-up. I weight the plan toward unhurried stops - the Secret Buddha Garden, a Lipa Noi swim - where an electric cruises happiest between longer pauses. And I aim west for the late light, riding the cooler dusk ring road home. Plan around a full morning charge, an early start, an anticlockwise loop and a lunch socket, and the whole island becomes one comfortable trip.
