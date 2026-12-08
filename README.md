@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [Who should rent Kawasaki Ninja 500 on Koh Samui?](https://samui-bikes.com/en/motorcycle-rental-koh-samui/rent-kawasaki-ninja-500/who-should-rent-kawasaki-ninja-500-on-koh-samui/)
+
+At my shop a British rider handed back a 300 sport bike and asked for more punch but the same friendly manners, and the Ninja 500 was the obvious answer - real overtaking power and relaxed highway cruising without jumping to an intimidating litre bike. That is its rider: experienced enough to want more, sensible enough not to want too much. On the Nathon straight its 451cc twin's 51 horses pull with an authority Samui's smaller sport bikes cannot match, friendly but real. Loading a pillion at Bophut, its roomy seat and gentle position welcome a passenger where smaller sport bikes offer token perches - a couple toured the whole island two-up on one, comfortable all day. But its full-size performance and manual gearbox demand a licence and experience, so first-timers I steer to a scooter. It suits confident, licensed riders who want genuine sport-bike pace with comfort to tour all day and carry a pillion - more capable than a 300, friendlier than a litre bike.
+
+*December 8, 2026 · EN*
+
 ### [Who should rent Honda CB300R on Koh Samui?](https://samui-bikes.com/en/motorcycle-rental-koh-samui/rent-honda-cb300r/who-should-rent-honda-cb300r-on-koh-samui/)
 
 At the Chaweng motorbike shop a German rider with seven years on naked bikes checked the CB300R's chain tension, levers and riding position before signing - not a tourist wanting transport but a motorcyclist wanting Samui's mountain roads ridden properly, and up the Nathon pass he took every corner at the bike's natural pace. Its 31 horsepower single pulled cleanly through the 8 per cent viewpoint climb at 55 km/h in third where a Click 125 would crawl in low gear. At 147 kg with combined braking it forgives unfamiliar Thai roads while staying engaging, a strong first-Thailand rental for anyone who rides 250 to 400cc at home. On the ring road straight sixth gear ran a relaxed 95 km/h. It is wrong for scooter-only riders - it needs a motorcycle licence and geared-bike experience. It suits licensed riders planning mountain and ring road routes who want feedback, not just transport - my most satisfied renters.
