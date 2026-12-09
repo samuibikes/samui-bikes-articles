@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [Why NIU NQi GTS is a premium e scooter on Samui?](https://samui-bikes.com/en/e-scooter-rental-koh-samui/rent-niu-nqi-gts/why-niu-nqi-gts-is-a-premium-e-scooter-on-samui/)
+
+I took the NQi GTS past Bo Phut one calm March evening and it felt more polished than the electrics I usually ride here - planted through the curves, progressive brakes, the app on my phone telling me exactly what range remained. Premium, to me, is not badges but calm, confident riding. Six years here have taught me a settled chassis is a safety feature, and the GTS's 114 kg gives it a composed feel through the Choeng Mon bends that flightier electrics cannot match. Covering 120 km around the north coast I never felt range pressure and rode better for it, its 135-160 km reach removing the stress that makes lesser electrics tiring. At a Lamai café the app laid out live range, health and the nearest charge point. I never hide that it has combined braking, not ABS, so wet descents ask for a skilled hand. Its composed handling, long range and live app data combine into calm, confident riding - polish that is really a safety story.
+
+*December 9, 2026 · EN*
+
 ### [Who should rent Kawasaki Ninja 500 on Koh Samui?](https://samui-bikes.com/en/motorcycle-rental-koh-samui/rent-kawasaki-ninja-500/who-should-rent-kawasaki-ninja-500-on-koh-samui/)
 
 At my shop a British rider handed back a 300 sport bike and asked for more punch but the same friendly manners, and the Ninja 500 was the obvious answer - real overtaking power and relaxed highway cruising without jumping to an intimidating litre bike. That is its rider: experienced enough to want more, sensible enough not to want too much. On the Nathon straight its 451cc twin's 51 horses pull with an authority Samui's smaller sport bikes cannot match, friendly but real. Loading a pillion at Bophut, its roomy seat and gentle position welcome a passenger where smaller sport bikes offer token perches - a couple toured the whole island two-up on one, comfortable all day. But its full-size performance and manual gearbox demand a licence and experience, so first-timers I steer to a scooter. It suits confident, licensed riders who want genuine sport-bike pace with comfort to tour all day and carry a pillion - more capable than a 300, friendlier than a litre bike.
