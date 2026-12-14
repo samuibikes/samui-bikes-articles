@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [When Honda Rebel 300 is the right cruiser for Samui?](https://samui-bikes.com/en/motorcycle-rental-koh-samui/rent-honda-cmx300-rebel/when-honda-rebel-300-is-the-right-cruiser-for-samui/)
+
+I take the Rebel 300 out when the plan is simply to drift along the coast with nowhere to be - cruising the Bophut shoreline one warm afternoon, feet forward and engine loafing with the sea on one side, its relaxed stance matched the mood exactly, and nothing in my fleet feels more right for ambling the flat coastal roads. It makes special sense for evening runs: out to Fisherman's Village as the light faded, its low seat and gentle power let me watch the view rather than the road. It is the right pick when you want a manual gearbox without intimidation, rewarding smooth, lazy shifting on quiet roads. But for the Lad Koh bends, hard off-road or fast two-up highway miles it is not the tool - I once took it up a steep climb and wished for a sportier bike. Pick it for relaxed coastal cruising, evening runs and easy-paced days - whenever the mood is to amble and enjoy the view rather than chase the bends.
+
+*December 14, 2026 · EN*
+
 ### [Which is better Click 160 vs Click 125 for Samui?](https://samui-bikes.com/en/scooter-rental-koh-samui/rent-honda-click-160/which-is-better-click-160-vs-click-125-for-samui/)
 
 I rode the Click 160 and Click 125 back-to-back over the same Chaweng-to-Lamai route for a straight answer - on flat town roads they feel almost identical, both light, easy and friendly, the difference appearing only the moment the road tilts uphill or a passenger climbs on. Climbing the Big Buddha hill two-up, the 160's 157cc held a steady pace while the 125 dropped speed and needed patience, that extra 32cc worth real money on Samui's gradients. On the open Nathon straights the 160 sits comfortably near 90 with reserve for overtaking while the 125 gets there with nothing left. But the 125 is the cheaper hire and barely thirstier, so for short flat town hops its advantages go unused. The 160's front ABS also adds a wet-weather edge the base 125 lacks. Send hill-climbing, two-up and Ring Road riders to the 160; short-hop, flat-route budget riders to the 125 - the do-more upgrade against the do-enough saver.
