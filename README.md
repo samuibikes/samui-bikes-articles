@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [Where to take Merida big nine on Koh Samui?](https://samui-bikes.com/en/bicycle-rental-koh-samui/rent-merida-big-nine-15/where-to-take-merida-big-nine-on-koh-samui/)
+
+I did the full 50 km ring road on the Big.Nine 15 in 3h10 with two stops and it was well-matched to every section - the Acera took the 8 per cent Nathon climb without complaint, the 29ers rolled the north coast straight, the XCM soaked the south coast buzz. The flat 18 km north coast from Chaweng to Mae Nam is its most photogenic run, wooden piers and the Fisherman's Village, its upright geometry suiting the relaxed pace in 55 minutes. The 3.5 km Na Muang waterfall trail it takes in 22 minutes with the fork active - I lock the XCM for the return, unlock at the junction - adding the island's best off-road section. Above Nathon 5 km of compacted plantation dirt at 15 to 18 km/h is its most adventurous dry-condition terrain. The ring road is its best route; add the north coast for scenery and the Na Muang trail when dry, then lock the fork for the ride home.
+
+*December 15, 2026 · EN*
+
 ### [When Honda Rebel 300 is the right cruiser for Samui?](https://samui-bikes.com/en/motorcycle-rental-koh-samui/rent-honda-cmx300-rebel/when-honda-rebel-300-is-the-right-cruiser-for-samui/)
 
 I take the Rebel 300 out when the plan is simply to drift along the coast with nowhere to be - cruising the Bophut shoreline one warm afternoon, feet forward and engine loafing with the sea on one side, its relaxed stance matched the mood exactly, and nothing in my fleet feels more right for ambling the flat coastal roads. It makes special sense for evening runs: out to Fisherman's Village as the light faded, its low seat and gentle power let me watch the view rather than the road. It is the right pick when you want a manual gearbox without intimidation, rewarding smooth, lazy shifting on quiet roads. But for the Lad Koh bends, hard off-road or fast two-up highway miles it is not the tool - I once took it up a steep climb and wished for a sportier bike. Pick it for relaxed coastal cruising, evening runs and easy-paced days - whenever the mood is to amble and enjoy the view rather than chase the bends.
