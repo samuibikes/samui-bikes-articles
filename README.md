@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [When is Yamaha Fazzio the right scooter for Samui?](https://samui-bikes.com/en/scooter-rental-koh-samui/rent-yamaha-fazzio/when-is-yamaha-fazzio-the-right-scooter-for-samui/)
+
+I keep a Fazzio for short hops, and most of my Bophut-to-Chaweng errands fall under fifteen kilometres - the band where it is unbeatable: light enough to flick through traffic, frugal enough to ignore the gauge for days. It is also the perfect first-week calibration tool, its low seat and 95 kg letting a rusty rider relearn control on the quiet Mae Nam back lanes before facing the ring road. In April heat, paddling it backwards out of a tight Chaweng bay costs almost no effort where a heavy scooter is real work. On a month-long stay its Blue Core hybrid sips so gently it crosses town for the best part of a week on the 4.2-litre tank, saving real money against a thirsty maxi-scooter. It stops being right for the full 51 km ring road or two-up Big Buddha climbs. Pick it when your days are short, town-based and solo; switch to a 155 or 350 once you plan full loops or two-up mountain climbs.
+
+*December 16, 2026 · EN*
+
 ### [Where to take Merida big nine on Koh Samui?](https://samui-bikes.com/en/bicycle-rental-koh-samui/rent-merida-big-nine-15/where-to-take-merida-big-nine-on-koh-samui/)
 
 I did the full 50 km ring road on the Big.Nine 15 in 3h10 with two stops and it was well-matched to every section - the Acera took the 8 per cent Nathon climb without complaint, the 29ers rolled the north coast straight, the XCM soaked the south coast buzz. The flat 18 km north coast from Chaweng to Mae Nam is its most photogenic run, wooden piers and the Fisherman's Village, its upright geometry suiting the relaxed pace in 55 minutes. The 3.5 km Na Muang waterfall trail it takes in 22 minutes with the fork active - I lock the XCM for the return, unlock at the junction - adding the island's best off-road section. Above Nathon 5 km of compacted plantation dirt at 15 to 18 km/h is its most adventurous dry-condition terrain. The ring road is its best route; add the north coast for scenery and the Na Muang trail when dry, then lock the fork for the ride home.
