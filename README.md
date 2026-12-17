@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [Hidden north coast road Mae Nam to Bo Phut](https://samui-bikes.com/en/blog/routes/hidden-north-coast-road-mae-nam-to-bo-phut/)
+
+Six years on Samui and I still meet long-stay visitors who have never found the backroad between Mae Nam and Bo Phut - it is on no tourist map or guesthouse board, and riding it reveals a different island moving at the pace of the people who live here. The turn is easy to miss: heading east through Mae Nam, take the narrow left just past the fresh market with the hand-painted fish sign, not the 7-Eleven junction, and the asphalt narrows to one lane with coconut palms closing in. For four kilometres it runs between working farms with swept ground, no speed humps, almost no traffic beyond a slow farm truck. At Ban Bo Phut I stop for 20-baht nam manao, then reach the Bang Rak fishing pier where Ko Pha-ngan sits close on the horizon. The last kilometre runs into Fisherman's Village. Ride it on something low and narrow - the Scoopy, Filano or Click 125 are ideal; leave the wide XMAX for the ring road.
+
+*December 17, 2026 · EN*
+
 ### [When is Yamaha Fazzio the right scooter for Samui?](https://samui-bikes.com/en/scooter-rental-koh-samui/rent-yamaha-fazzio/when-is-yamaha-fazzio-the-right-scooter-for-samui/)
 
 I keep a Fazzio for short hops, and most of my Bophut-to-Chaweng errands fall under fifteen kilometres - the band where it is unbeatable: light enough to flick through traffic, frugal enough to ignore the gauge for days. It is also the perfect first-week calibration tool, its low seat and 95 kg letting a rusty rider relearn control on the quiet Mae Nam back lanes before facing the ring road. In April heat, paddling it backwards out of a tight Chaweng bay costs almost no effort where a heavy scooter is real work. On a month-long stay its Blue Core hybrid sips so gently it crosses town for the best part of a week on the 4.2-litre tank, saving real money against a thirsty maxi-scooter. It stops being right for the full 51 km ring road or two-up Big Buddha climbs. Pick it when your days are short, town-based and solo; switch to a 155 or 350 once you plan full loops or two-up mountain climbs.
