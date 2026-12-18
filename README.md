@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [When to choose CB500X over smaller bikes on Samui?](https://samui-bikes.com/en/motorcycle-rental-koh-samui/rent-honda-cb500x/when-to-choose-cb500x-over-smaller-bikes-on-samui/)
+
+On the Nathon straight at 95 km/h the CB500X's twin sits relaxed in fifth at 6,500 rpm where the CB300R reads as commitment - it covers highway distance without the motor working. Two-up to the Nathon viewpoint it was audibly working the gradient but not stressed, while the CB300R with a pillion there needs frequent downshifts. Across a three-day rental I averaged 110 km a day, and its touring seat and ergonomics spared the accumulated ache the CB300R's narrower position builds by day's end. On the Donsak ferry mainland day - 180 km with highway sections at 100 km/h - it was in its element where the CB300R works at its limit. But on a 50 km Samui switchback circuit the lighter CB300R is more precise and communicative. It beats smaller bikes on any day over 80 km, two-up touring or a mainland ferry run; under 70 km solo on switchbacks, the CB300R is more fun.
+
+*December 18, 2026 · EN*
+
 ### [Hidden north coast road Mae Nam to Bo Phut](https://samui-bikes.com/en/blog/routes/hidden-north-coast-road-mae-nam-to-bo-phut/)
 
 Six years on Samui and I still meet long-stay visitors who have never found the backroad between Mae Nam and Bo Phut - it is on no tourist map or guesthouse board, and riding it reveals a different island moving at the pace of the people who live here. The turn is easy to miss: heading east through Mae Nam, take the narrow left just past the fresh market with the hand-painted fish sign, not the 7-Eleven junction, and the asphalt narrows to one lane with coconut palms closing in. For four kilometres it runs between working farms with swept ground, no speed humps, almost no traffic beyond a slow farm truck. At Ban Bo Phut I stop for 20-baht nam manao, then reach the Bang Rak fishing pier where Ko Pha-ngan sits close on the horizon. The last kilometre runs into Fisherman's Village. Ride it on something low and narrow - the Scoopy, Filano or Click 125 are ideal; leave the wide XMAX for the ring road.
