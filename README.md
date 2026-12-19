@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [Which is better NIU NQi GTS vs MQi Sport on Samui?](https://samui-bikes.com/en/e-scooter-rental-koh-samui/rent-niu-nqi-gts/which-is-better-niu-nqi-gts-vs-mqi-sport-on-samui/)
+
+I rode the NQi GTS and MQi+ Sport back-to-back on the same Chaweng-to-Lamai stretch to settle which NIU suits which rider - both share the brand's polish and app, but aim at different days: the GTS the performance, long-range machine, the MQi+ Sport the light, affordable town runabout. Up the ring road past Bo Phut the gap was obvious, the GTS's 3000-watt motor surging to 70 km/h while the MQi+ Sport topped gently around 45. Range splits them as clearly - the GTS's dual battery returns 135-160 km against 70-90, and I would not attempt the Taling Ngam loop on the MQi+ Sport. But at 75 kg the MQi+ Sport flicked around a tight Nathon car park where the 114 kg GTS demanded effort, and it is the cheaper rental. Choose the NQi GTS for speed, range and stability on ambitious island days; the lighter, cheaper MQi+ Sport for easy handling and town value.
+
+*December 19, 2026 · EN*
+
 ### [When to choose CB500X over smaller bikes on Samui?](https://samui-bikes.com/en/motorcycle-rental-koh-samui/rent-honda-cb500x/when-to-choose-cb500x-over-smaller-bikes-on-samui/)
 
 On the Nathon straight at 95 km/h the CB500X's twin sits relaxed in fifth at 6,500 rpm where the CB300R reads as commitment - it covers highway distance without the motor working. Two-up to the Nathon viewpoint it was audibly working the gradient but not stressed, while the CB300R with a pillion there needs frequent downshifts. Across a three-day rental I averaged 110 km a day, and its touring seat and ergonomics spared the accumulated ache the CB300R's narrower position builds by day's end. On the Donsak ferry mainland day - 180 km with highway sections at 100 km/h - it was in its element where the CB300R works at its limit. But on a 50 km Samui switchback circuit the lighter CB300R is more precise and communicative. It beats smaller bikes on any day over 80 km, two-up touring or a mainland ferry run; under 70 km solo on switchbacks, the CB300R is more fun.
