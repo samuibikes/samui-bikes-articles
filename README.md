@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [Why rent Yamaha Aerox for Samui day rides?](https://samui-bikes.com/en/scooter-rental-koh-samui/rent-yamaha-aerox/why-rent-yamaha-aerox-for-samui-day-rides/)
+
+I choose the Aerox for my own Samui day rides more than any other scooter on the lot - setting out from Chaweng at dawn for a full loop, I want the kilometres enjoyable rather than merely tolerable, and the 155cc engine turns a routine Ring Road circuit into a ride I look forward to. Covering the long southern stretch past Thong Krut and Taling Ngam it never runs out of breath the way a 125 does, holding highway pace with reserve to overtake a slow pickup, so I plan bigger days without anxiety. On breezy west-coast afternoons toward Nathon its weight and planted chassis shrug off the crosswinds that unsettle lighter scooters. I stretch the 5.5-litre tank across a full day, stopping at the Maenam PTT only once on a complete loop. Renters hand it back still buzzing - one French couple extended on the spot after a single Lad Koh loop. Its pace, planted stability and frugal tank turn full island loops into genuinely enjoyable riding.
+
+*December 20, 2026 · EN*
+
 ### [Which is better NIU NQi GTS vs MQi Sport on Samui?](https://samui-bikes.com/en/e-scooter-rental-koh-samui/rent-niu-nqi-gts/which-is-better-niu-nqi-gts-vs-mqi-sport-on-samui/)
 
 I rode the NQi GTS and MQi+ Sport back-to-back on the same Chaweng-to-Lamai stretch to settle which NIU suits which rider - both share the brand's polish and app, but aim at different days: the GTS the performance, long-range machine, the MQi+ Sport the light, affordable town runabout. Up the ring road past Bo Phut the gap was obvious, the GTS's 3000-watt motor surging to 70 km/h while the MQi+ Sport topped gently around 45. Range splits them as clearly - the GTS's dual battery returns 135-160 km against 70-90, and I would not attempt the Taling Ngam loop on the MQi+ Sport. But at 75 kg the MQi+ Sport flicked around a tight Nathon car park where the 114 kg GTS demanded effort, and it is the cheaper rental. Choose the NQi GTS for speed, range and stability on ambitious island days; the lighter, cheaper MQi+ Sport for easy handling and town value.
