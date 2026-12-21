@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [Where to ride Yamaha Aerox around Koh Samui?](https://samui-bikes.com/en/scooter-rental-koh-samui/rent-yamaha-aerox/where-to-ride-yamaha-aerox-around-koh-samui/)
+
+I start most Aerox days on the Ring Road anticlockwise out of Chaweng toward Lamai, the long well-surfaced sweepers letting the 155cc settle into its stride on gentle curves that reward the sporty chassis without demanding skill - where I send first-timers to feel the pace build safely. The Lad Koh viewpoint climb is where it feels most in its element, the switchbacks taken at a steady lean, the firm suspension holding a clean line to the sea-view car park, the one road I recommend above all to feel why it is called sporty. On quiet early mornings I run the smooth south coast to Thong Krut and the Five Islands viewpoint before the heat. I keep it off the rough dirt behind Wat Plai Laem, its road tyres and low front no business on gravel. The north-coast café run between Maenam and Bophut suits gentler days. Ride it on the Ring Road sweepers, the Lad Koh climb and the open southern coast - off dirt and gridlock.
+
+*December 21, 2026 · EN*
+
 ### [Why rent Yamaha Aerox for Samui day rides?](https://samui-bikes.com/en/scooter-rental-koh-samui/rent-yamaha-aerox/why-rent-yamaha-aerox-for-samui-day-rides/)
 
 I choose the Aerox for my own Samui day rides more than any other scooter on the lot - setting out from Chaweng at dawn for a full loop, I want the kilometres enjoyable rather than merely tolerable, and the 155cc engine turns a routine Ring Road circuit into a ride I look forward to. Covering the long southern stretch past Thong Krut and Taling Ngam it never runs out of breath the way a 125 does, holding highway pace with reserve to overtake a slow pickup, so I plan bigger days without anxiety. On breezy west-coast afternoons toward Nathon its weight and planted chassis shrug off the crosswinds that unsettle lighter scooters. I stretch the 5.5-litre tank across a full day, stopping at the Maenam PTT only once on a complete loop. Renters hand it back still buzzing - one French couple extended on the spot after a single Lad Koh loop. Its pace, planted stability and frugal tank turn full island loops into genuinely enjoyable riding.
