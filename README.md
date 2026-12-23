@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [What makes Kawasaki Z650RS retro modern classic?](https://samui-bikes.com/en/motorcycle-rental-koh-samui/rent-kawasaki-z650rs/what-makes-kawasaki-z650rs-retro-modern-classic/)
+
+On the ring road at 80 km/h the Z650RS's 649cc twin makes smooth, authoritative midrange the round headlights and chrome tank never suggest - the styling references Kawasaki's 1976 Z650, the engine is a modern 67-horsepower fuel-injected twin with ride modes and traction control, and it rides more powerfully than it looks. Parked at the Fisherman's Village its teardrop tank, spoked wheels and chrome exhaust are precise period references, not approximations, drawing reactions modern bikes do not. Through the Nathon switchbacks its Showa SFF-BP inverted fork - premium kit on a retro bike - tracked with a precision vintage components never had. Switching from Sport to Road mode, I found the calmer traction threshold better for Samui's roads. Its spoked wheels are aesthetic here, its Dunlops and clearance tarmac-focused. It is no compromised tribute: the twin, Showa suspension, ABS and traction control are fully modern, wrapped in retro styling that fits Samui's coastal setting.
+
+*December 23, 2026 · EN*
+
 ### [Who should rent Giant Talon 3 for Samui cycling?](https://samui-bikes.com/en/bicycle-rental-koh-samui/rent-giant-talon-3/who-should-rent-giant-talon-3-for-samui-cycling/)
 
 I parked the Giant Talon 3 outside the Bo Phut morning market and it generated zero drama over three hours - sits securely, needs no special attention, ready on demand, which describes its ideal rider: someone wanting a capable mountain bike for the ring road without paying for the Marlin 5's premium fork and wheels. A first-time MTB rider from the UK doing one ring road loop felt comfortable on its 27.5-inch wheels, SR Suntour fork and 21-speed Shimano within a few kilometres, more forgiving than the sharper Marlin. It rents 100 to 150 baht a day under the Trek, a real saving over four days with no meaningful terrain compromise. On the flat 20 km north coast at easy pace with photo stops it is more than enough. It is not Samui's best bike - the Marlin 5 is - but for first-time riders and budget multi-day renters on the ring road, it is the most practical pick.
