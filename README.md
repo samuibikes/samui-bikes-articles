@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [How Royal Enfield Himalayan handles Samui offroad?](https://samui-bikes.com/en/motorcycle-rental-koh-samui/rent-royal-enfield-himalayan-450/how-royal-enfield-himalayan-handles-samui-offroad/)
+
+On the 800 m loose gravel of the Nathon plantation track I hold first gear at 12 to 15 km/h and feed the throttle in small increments - the Himalayan 450's low-rpm torque finds grip, while aggressive throttle just spins the rear. On rough ground I stand on the pegs to keep weight off the chassis; the footrest and bar height suit standing for a 175 to 185 cm rider, weight rearward on loose surfaces to stop front-wheel dig. Down the 4 km, 8 per cent plantation descent I favour the rear brake, since the front on a loaded adventure bike risks lifting the rear, and its rear drum slows progressively with no lock. On the 200 m Hua Thanon sand I carry momentum, as stopping means manhandling. Through an 8 m, 15 cm stream bed I crawl at 8 km/h, the 230 mm clearance keeping the exhaust dry. Five habits: first gear on loose surfaces, stand on rough ground, rear brake downhill, momentum on sand, crawl the water.
+
+*December 24, 2026 · EN*
+
 ### [What makes Kawasaki Z650RS retro modern classic?](https://samui-bikes.com/en/motorcycle-rental-koh-samui/rent-kawasaki-z650rs/what-makes-kawasaki-z650rs-retro-modern-classic/)
 
 On the ring road at 80 km/h the Z650RS's 649cc twin makes smooth, authoritative midrange the round headlights and chrome tank never suggest - the styling references Kawasaki's 1976 Z650, the engine is a modern 67-horsepower fuel-injected twin with ride modes and traction control, and it rides more powerfully than it looks. Parked at the Fisherman's Village its teardrop tank, spoked wheels and chrome exhaust are precise period references, not approximations, drawing reactions modern bikes do not. Through the Nathon switchbacks its Showa SFF-BP inverted fork - premium kit on a retro bike - tracked with a precision vintage components never had. Switching from Sport to Road mode, I found the calmer traction threshold better for Samui's roads. Its spoked wheels are aesthetic here, its Dunlops and clearance tarmac-focused. It is no compromised tribute: the twin, Showa suspension, ABS and traction control are fully modern, wrapped in retro styling that fits Samui's coastal setting.
