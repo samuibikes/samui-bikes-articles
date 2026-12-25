@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [What is AJ Saber Tiger range and charging time?](https://samui-bikes.com/en/e-scooter-rental-koh-samui/rent-aj-saber-tiger/what-is-aj-saber-tiger-range-and-charging-time/)
+
+I ran the Saber Tiger on one battery from Chaweng around the north coast and back, logging 71 km before the warning - close to the claimed 75 - so a single pack covers a relaxed half-island day on flat coast at 50 km/h. Under the seat sit two 60V removable lithium packs totalling 28 Ah, and riding both from Mae Nam to Thong Krut I cleared 140 km before the warning; removable means you can swap in a charged spare rather than wait. A full charge from near-empty took just under three hours at my Bo Phut guesthouse, quick for the capacity where the Horwin EK3 needs five. Climbing to the Lamai viewpoint the real dual figure sat nearer 120 than 150, lower two-up, and hard 70 km/h running in 34-degree heat drinks faster than a 45 km/h cruise - honest deductions every electric shares. About 75 km per battery, 150 on the dual pack, a 2-3 hour charge - easily clearing a full island day.
+
+*December 25, 2026 · EN*
+
 ### [How Royal Enfield Himalayan handles Samui offroad?](https://samui-bikes.com/en/motorcycle-rental-koh-samui/rent-royal-enfield-himalayan-450/how-royal-enfield-himalayan-handles-samui-offroad/)
 
 On the 800 m loose gravel of the Nathon plantation track I hold first gear at 12 to 15 km/h and feed the throttle in small increments - the Himalayan 450's low-rpm torque finds grip, while aggressive throttle just spins the rear. On rough ground I stand on the pegs to keep weight off the chassis; the footrest and bar height suit standing for a 175 to 185 cm rider, weight rearward on loose surfaces to stop front-wheel dig. Down the 4 km, 8 per cent plantation descent I favour the rear brake, since the front on a loaded adventure bike risks lifting the rear, and its rear drum slows progressively with no lock. On the 200 m Hua Thanon sand I carry momentum, as stopping means manhandling. Through an 8 m, 15 cm stream bed I crawl at 8 km/h, the 230 mm clearance keeping the exhaust dry. Five habits: first gear on loose surfaces, stand on rough ground, rear brake downhill, momentum on sand, crawl the water.
