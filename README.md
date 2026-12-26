@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [Why CB300R is top motorbike rental choice on Samui?](https://samui-bikes.com/en/motorcycle-rental-koh-samui/rent-honda-cb300r/why-cb300r-is-top-motorbike-rental-choice-on-samui/)
+
+At the Nathon switchback a 200cc budget bike's front brake faded under repeated descents; I switched to the CB300R next day, rode the same section three times with consistent braking and a Showa fork that tracked the surface, and have not recommended anything below it for Samui mountain roads since. It fills the fleet's sweet spot: budget 150s are too small above 70 km/h, the MT-03's 37 horsepower suits a bigger island, but the CB300R's 31 is calibrated exactly for Samui - enough for the mountains, not so much it endangers less-experienced riders. A unit inspected after eight months of daily rental idled smoothly with unchanged brake feel, Honda's Thai-market build holding through the climate. Its weekly rate runs about 1,400 baht under the MT-03, whose extra power goes unused on speed-limited roads. For a licensed rider wanting Samui's mountain roads at their natural pace, it matches roads, climate and rate - I stopped recommending anything else.
+
+*December 26, 2026 · EN*
+
 ### [What is AJ Saber Tiger range and charging time?](https://samui-bikes.com/en/e-scooter-rental-koh-samui/rent-aj-saber-tiger/what-is-aj-saber-tiger-range-and-charging-time/)
 
 I ran the Saber Tiger on one battery from Chaweng around the north coast and back, logging 71 km before the warning - close to the claimed 75 - so a single pack covers a relaxed half-island day on flat coast at 50 km/h. Under the seat sit two 60V removable lithium packs totalling 28 Ah, and riding both from Mae Nam to Thong Krut I cleared 140 km before the warning; removable means you can swap in a charged spare rather than wait. A full charge from near-empty took just under three hours at my Bo Phut guesthouse, quick for the capacity where the Horwin EK3 needs five. Climbing to the Lamai viewpoint the real dual figure sat nearer 120 than 150, lower two-up, and hard 70 km/h running in 34-degree heat drinks faster than a 45 km/h cruise - honest deductions every electric shares. About 75 km per battery, 150 on the dual pack, a 2-3 hour charge - easily clearing a full island day.
