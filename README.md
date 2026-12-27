@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [Who should rent AJ Saber Tiger e scooter on Samui?](https://samui-bikes.com/en/e-scooter-rental-koh-samui/rent-aj-saber-tiger/who-should-rent-aj-saber-tiger-e-scooter-on-samui/)
+
+I handed the Saber Tiger keys to a German cyclist outside our Chaweng shop one humid March morning and he had it figured before the first roundabout - electric, keeping up with traffic, reaching Lamai without a charge stop. That confident, distance-minded profile is exactly who its 2000 W motor and dual battery reward. Up the ring road toward Bo Phut I held 68 km/h with petrol traffic and never felt it strain, its 80 km/h ceiling the reason confident riders pick it over the 45 km/h electrics. Eco-travellers who still want the far south are its audience: I rode Mae Nam to Thong Krut and back, 90-odd km, on one dual-battery charge. Two-up to the Secret Buddha Garden its motor pulled the climb without wheezing. But it has no ABS and its speed tempts inexperienced renters, so I steer beginners to a Yadea or NIU. It suits the confident rider wanting 80 km/h pace and 150 km of range for full island days, not the nervous first-timer.
+
+*December 27, 2026 · EN*
+
 ### [Why CB300R is top motorbike rental choice on Samui?](https://samui-bikes.com/en/motorcycle-rental-koh-samui/rent-honda-cb300r/why-cb300r-is-top-motorbike-rental-choice-on-samui/)
 
 At the Nathon switchback a 200cc budget bike's front brake faded under repeated descents; I switched to the CB300R next day, rode the same section three times with consistent braking and a Showa fork that tracked the surface, and have not recommended anything below it for Samui mountain roads since. It fills the fleet's sweet spot: budget 150s are too small above 70 km/h, the MT-03's 37 horsepower suits a bigger island, but the CB300R's 31 is calibrated exactly for Samui - enough for the mountains, not so much it endangers less-experienced riders. A unit inspected after eight months of daily rental idled smoothly with unchanged brake feel, Honda's Thai-market build holding through the climate. Its weekly rate runs about 1,400 baht under the MT-03, whose extra power goes unused on speed-limited roads. For a licensed rider wanting Samui's mountain roads at their natural pace, it matches roads, climate and rate - I stopped recommending anything else.
