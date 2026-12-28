@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [Day my e scooter ran out battery Samui lessons](https://samui-bikes.com/en/blog/stories/day-my-e-scooter-ran-out-battery-samui-lessons/)
+
+I planned a 42 km Chaweng loop - north to Mae Nam, west to Nathon, south through Taling Ngam, back - on a Horwin EK3 at 55 per cent, plenty on its 120 km range. The planner missed 35-degree heat compressing range, two beach stops stretching it to 48 km, and an uphill from Nathon I misremembered as flat. At Nathon the dash read 15 per cent and I did the arithmetic wrong, pressing on; it cut power on a gradient and became a 92 kg object I pushed 800 metres until a pickup driver loaded it in and refused payment. Three hours at a hotel socket got it from 2 to 60 per cent. Now I apply a 30 per cent rule: below that and over 10 km from a charger, I stop - because heat, gradient and speed compress the real 85 km well below the quoted 120. The NIU MQi+ Sport's live-range app handles this better. I still love e-scooters; I just plan properly.
+
+*December 28, 2026 · EN*
+
 ### [Who should rent AJ Saber Tiger e scooter on Samui?](https://samui-bikes.com/en/e-scooter-rental-koh-samui/rent-aj-saber-tiger/who-should-rent-aj-saber-tiger-e-scooter-on-samui/)
 
 I handed the Saber Tiger keys to a German cyclist outside our Chaweng shop one humid March morning and he had it figured before the first roundabout - electric, keeping up with traffic, reaching Lamai without a charge stop. That confident, distance-minded profile is exactly who its 2000 W motor and dual battery reward. Up the ring road toward Bo Phut I held 68 km/h with petrol traffic and never felt it strain, its 80 km/h ceiling the reason confident riders pick it over the 45 km/h electrics. Eco-travellers who still want the far south are its audience: I rode Mae Nam to Thong Krut and back, 90-odd km, on one dual-battery charge. Two-up to the Secret Buddha Garden its motor pulled the climb without wheezing. But it has no ABS and its speed tempts inexperienced renters, so I steer beginners to a Yadea or NIU. It suits the confident rider wanting 80 km/h pace and 150 km of range for full island days, not the nervous first-timer.
