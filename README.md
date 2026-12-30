@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [Why rent Honda Forza 350 for two up Samui trips?](https://samui-bikes.com/en/scooter-rental-koh-samui/rent-honda-forza-350/why-rent-honda-forza-350-for-two-up-samui-trips/)
+
+I rode the Forza 350 two-up to the Big Buddha area and the 330cc climbed without a hint of strain - carrying a passenger is where small scooters struggle most, combined weight sapping their power on every gradient, while the Forza's torque keeps hills, overtakes and junctions effortless with two aboard. My passenger stepped off after a full island loop with no complaints, the wide, deeply padded pillion seat and well-placed footrests a genuinely comfortable place for hours. Pulling away two-up from Bophut it stays planted, its weight and long wheelbase reassuring where lighter scooters go top-heavy loaded. Its deep underseat space took both helmets and a bag with room over, so neither rider wears a backpack. Caught in Lamai rain with a passenger, its dual-channel ABS and traction control gave a real margin. It is the best two-up Samui scooter: torque up hills, a comfortable pillion seat and grab rails, and storage that swallows the gear.
+
+*December 30, 2026 · EN*
+
 ### [Which is better Yamaha MT-03 vs Honda CB300R on Samui?](https://samui-bikes.com/en/motorcycle-rental-koh-samui/rent-yamaha-mt-03/which-is-better-yamaha-mt03-vs-honda-cb300r-samui/)
 
 I rode the MT-03 and CB300R up the Nathon pass on back-to-back mornings: at the same corner entry the MT-03's 321cc twin from 4,500 rpm gave a more urgent exit than the CB300R's 286cc single from 6,000, about 8 per cent faster through the section, though the CB300R stayed just as controlled with more downshifting. On the ring road the twin's smooth 6,500 rpm midrange contrasts the single's characterful 7,800 - a preference, neither superior at Samui speeds. On the central viewpoint climb the MT-03 held a higher gear with less downshifting, an edge above 70 per cent of the road's pace. But its rate runs about 200 baht a day more, 1,400 a week, and its radial-caliper brakes and KYB fork give more feedback for riders who use it. Pick the MT-03 if you have ridden twins, push mountain roads and can pay more; pick the CB300R - right for most - if its pace suits you and the saving matters.
