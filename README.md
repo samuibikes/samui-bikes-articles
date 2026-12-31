@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [Why Etran Myra is a practical e scooter on Samui?](https://samui-bikes.com/en/e-scooter-rental-koh-samui/rent-etran-myra/why-etran-myra-is-a-practical-e-scooter-on-samui/)
+
+I set out on the Myra one grey Mae Nam morning expecting to be impressed by power, and it was the practicality that won me - the rain came, the roads turned slick, and the rear ABS held me steady on a descent where I would normally tense. Six years here have taught me braking, not acceleration, keeps you upright, and when a dog crossed near Lamai the back wheel did not lock and slide. Over three days around Bo Phut I never planned a route around the battery; 180 km simply absorbed whatever I did, freeing me to ride where the day led and charge at night. Plugged in after a long day it was full in 2.5 hours, before dinner. Born a Thai delivery machine, it shrugs off the broken tarmac near Hua Thanon where flimsier scooters rattle. Its real story is not 7000 watts but everyday practicality: rear ABS in the wet, range that frees you from planning, quick charging, and toughness a confident rider feels daily.
+
+*December 31, 2026 · EN*
+
 ### [Why rent Honda Forza 350 for two up Samui trips?](https://samui-bikes.com/en/scooter-rental-koh-samui/rent-honda-forza-350/why-rent-honda-forza-350-for-two-up-samui-trips/)
 
 I rode the Forza 350 two-up to the Big Buddha area and the 330cc climbed without a hint of strain - carrying a passenger is where small scooters struggle most, combined weight sapping their power on every gradient, while the Forza's torque keeps hills, overtakes and junctions effortless with two aboard. My passenger stepped off after a full island loop with no complaints, the wide, deeply padded pillion seat and well-placed footrests a genuinely comfortable place for hours. Pulling away two-up from Bophut it stays planted, its weight and long wheelbase reassuring where lighter scooters go top-heavy loaded. Its deep underseat space took both helmets and a bag with room over, so neither rider wears a backpack. Caught in Lamai rain with a passenger, its dual-channel ABS and traction control gave a real margin. It is the best two-up Samui scooter: torque up hills, a comfortable pillion seat and grab rails, and storage that swallows the gear.
