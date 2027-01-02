@@ -12,6 +12,12 @@ a trip smoother. Curated by the team at [samui-bikes.com](https://samui-bikes.co
 
 <!-- LATEST:START -->
 
+### [Who should rent Honda Click 160 on Koh Samui?](https://samui-bikes.com/en/scooter-rental-koh-samui/rent-honda-click-160/who-should-rent-honda-click-160-on-koh-samui/)
+
+I handed a Click 160 to an Australian couple who had rented a Click 125 the year before and wanted 'the same but stronger' - the perfect description of its rider, and riding out toward Lamai two-up they felt the extra pull up the first rise. Two-up over the Big Buddha climb is where it justifies itself over the 125, holding a steady pace where the smaller Click sags, so couples sharing one scooter for real distances get genuine value from the 157cc engine while keeping the light, friendly Click feel. At 114 kg with a low 769 mm seat I thread it through Chaweng queues without a thought, then have pace in reserve for the open Ring Road. Its eSP+ torque holds a relaxed uphill pace in the heat where a straining 125 feels stressed. But absolute first-timers I still send to a gentler Scoopy. Rent it if you love the easy Click but want more pace for hills and two-up riding, or want one town-and-touring scooter.
+
+*January 2, 2027 · EN*
+
 ### [What makes Kawasaki Ninja 500 a great Sport bike?](https://samui-bikes.com/en/motorcycle-rental-koh-samui/rent-kawasaki-ninja-500/what-makes-kawasaki-ninja-500-a-great-sport-bike/)
 
 I rolled the Ninja 500 onto the Nathon straight and felt its 451cc parallel-twin pull strongly from the midrange without needing to be screamed - that accessible, torquey power is what makes it a great real-world sport bike, giving usable drive everywhere on roads where you rarely hold full revs. Out of a Lamai bend it delivers its 51 horses briskly yet never frighteningly, and a great sport bike is not the most powerful but the one whose performance you can fully exploit at 60-to-90 km/h. Its 785 mm seat is low for a full-size sport bike, so riders reach the ground easily and ride better for feeling planted at stops. Tipping into the Route 4169 sweepers its chassis feels stable and predictable, going exactly where I point without nervousness on patchy tarmac. Usable power, friendly delivery, a low seat and a trustworthy chassis make it a genuine sport bike that flatters real-world riders.
